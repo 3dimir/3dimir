@@ -8,6 +8,7 @@ Baking taught me to be precise and calculated, while cooking proved that sometim
 Another huge part of my life is video games. Game development is something I'm open to exploring -- who knows, maybe someday! :]  
 
 ### Projects
+- [Battle Simulator](https://github.com/3dimir/battle-simulator): GUI-modified turn-based combat simulator
 - [City Graph](https://github.com/3dimir/city-graph): Terminal-based graph representing a city map
 - [Payroll](https://github.com/3dimir/payroll-system): A simple Java CLI payroll system
 - [Playlist Manager](https://github.com/3dimir/playlist-manager): A Java CLI music playlist manager
