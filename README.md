@@ -1,5 +1,5 @@
 # Hi there!
-Hello 👋 my name is Vlad c:  
+Hello 👋 my name is Vlad  
 I'm currently enrolled as an undergraduate student at University at Albany and studying Computer Science.  
 Dedicated to becoming a Systems/Firmware Engineer and aim to constantly grow as a programmer.  
 
