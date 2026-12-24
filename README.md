@@ -10,6 +10,7 @@ Just ask.
 :]  
 
 ### Projects
+- [Interpreter](https://github.com/3dimir/SharQL): SharQL, a relational database language.
 - [Battle Simulator](https://github.com/3dimir/battle-simulator): GUI-modified turn-based combat simulator
 - [City Graph](https://github.com/3dimir/city-graph): Terminal-based graph representing a city map
 - [Payroll](https://github.com/3dimir/payroll-system): A simple Java CLI payroll system
