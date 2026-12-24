@@ -1,10 +1,11 @@
 # Hi there!
 Hello 👋 my name is Vlad  
-I'm currently enrolled as an undergraduate student at University at Albany and studying Computer Science with minors in ECE and Math.  
-Dedicated to becoming a Systems/Firmware Engineer and aim to constantly grow as a programmer.  
+I'm currently enrolled as an undergraduate student at University at Albany and studying Computer Science with a minor in Math.  
+Interested in Software Engineering, Data Analyst, and Actuarial roles, as well as aiming to constantly grow as a programmer.  
 
-When I'm not studying or working, I enjoy spending time with family and friends.  
-Pretty much do a little bit of everything, love to meet new people and form lasting connections.  
+When I'm not studying or working, I'm probably partying or spending time with family and friends.  
+Pretty much do a little bit of everything, morning walks with my partner, late-night code sesh, tinkering with my car.  
+Love to meet new people and form lasting connections.  
 Just ask.  
 :]  
 
